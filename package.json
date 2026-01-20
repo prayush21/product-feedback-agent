@@ -1,0 +1,30 @@
+{
+  "name": "feedback-pulse",
+  "version": "1.0.0",
+  "description": "AI-powered product feedback aggregation and analysis tool",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute feedback-db --local --file=./src/db/schema.sql",
+    "db:seed": "wrangler d1 execute feedback-db --local --file=./src/db/seed.sql",
+    "db:init:remote": "wrangler d1 execute feedback-db --remote --file=./src/db/schema.sql",
+    "db:seed:remote": "wrangler d1 execute feedback-db --remote --file=./src/db/seed.sql",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^4.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd"
+    ]
+  },
+  "packageManager": "pnpm@10.0.0+sha512.b8fef5494bd3fe4cbd4edabd0745df2ee5be3e4b0b8b08fa643aa3e4c6702ccc0f00d68fa8a8c9858a735a0032485a44990ed2810526c875e416f001b17df12b"
+}

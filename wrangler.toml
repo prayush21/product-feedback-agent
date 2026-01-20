@@ -1,0 +1,37 @@
+name = "feedback-pulse"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Development settings
+[dev]
+port = 8787
+local_protocol = "http"
+
+# Static assets (HTML dashboard)
+[assets]
+directory = "./public"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "a5c435b9-04ff-4781-aed2-28c601905050"
+
+# KV Namespace for caching
+[[kv_namespaces]]
+binding = "CACHE"
+id = "1b11d6ee7b9f4310b93f4df2664141a1"
+
+# Vectorize for semantic search
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "feedback-embeddings"
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# Environment variables
+[vars]
+ENVIRONMENT = "development"
