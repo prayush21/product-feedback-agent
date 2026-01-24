@@ -326,17 +326,17 @@ insightsRoutes.get("/sources", async (c) => {
   const result = await c.env.DB.prepare(
     `
     SELECT 
-      s.id as source_id,
-      s.name as source_name,
-      s.icon as source_icon,
-      s.color as source_color,
-      COUNT(f.id) as count,
+      s.id,
+      s.name,
+      s.icon,
+      s.color,
+      COUNT(f.id) as feedback_count,
       AVG(f.sentiment_score) as avg_sentiment,
       SUM(CASE WHEN f.urgency IN ('critical', 'high') THEN 1 ELSE 0 END) as urgent_count
     FROM sources s
     LEFT JOIN feedback f ON s.id = f.source_id
     GROUP BY s.id
-    ORDER BY count DESC
+    ORDER BY feedback_count DESC
   `,
   ).all();
 

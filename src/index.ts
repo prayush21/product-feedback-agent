@@ -6,6 +6,8 @@ import { feedbackRoutes } from "./routes/feedback";
 import { insightsRoutes } from "./routes/insights";
 import { searchRoutes } from "./routes/search";
 import { analysisRoutes } from "./routes/analysis";
+import { featureSpecsRoutes } from "./routes/feature-specs";
+import { aiValidatorRoutes } from "./routes/ai-validator";
 
 // Create Hono app with typed environment
 const app = new Hono<{ Bindings: Env }>();
@@ -35,6 +37,24 @@ app.route("/api/feedback", feedbackRoutes);
 app.route("/api/insights", insightsRoutes);
 app.route("/api/search", searchRoutes);
 app.route("/api/analyze", analysisRoutes);
+app.route("/api/feature-specs", featureSpecsRoutes);
+app.route("/api/ai", aiValidatorRoutes);
+
+// SPA fallback - serve index.html for all non-API routes
+// This allows client-side routing to work when refreshing pages
+app.get("*", async (c) => {
+  // If it's an API route, let the notFound handler deal with it
+  if (c.req.path.startsWith("/api")) {
+    return c.notFound();
+  }
+
+  // For all other routes, serve index.html to enable SPA routing
+  return c.html(
+    await fetch(new URL("/index.html", c.req.url).toString()).then((r) =>
+      r.text(),
+    ),
+  );
+});
 
 // 404 handler for API routes
 app.notFound((c) => {

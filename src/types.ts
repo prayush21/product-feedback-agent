@@ -68,6 +68,39 @@ export interface FeatureRequest {
   updated_at: string;
 }
 
+export interface FeatureSpec {
+  id: string;
+  title: string;
+  requirements: string;
+  context_feedback_ids: string[]; // JSON array stored as string in DB
+  theme_ids: string[]; // JSON array stored as string in DB
+  ai_mode: "validator" | "sounding_board";
+  is_note?: boolean; // True if this is a simple note without feedback context
+  conversation?: Array<{
+    role: "user" | "ai";
+    content: string;
+    mode?: string;
+    timestamp: string;
+  }> | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface FeatureSpecInput {
+  title: string;
+  requirements: string;
+  context_feedback_ids: string[];
+  theme_ids: string[];
+  ai_mode?: "validator" | "sounding_board";
+  is_note?: boolean; // True if this is a simple note without feedback context
+  conversation?: Array<{
+    role: "user" | "ai";
+    content: string;
+    mode?: string;
+    timestamp: string;
+  }> | null;
+}
+
 // Enums
 export type SentimentType = "positive" | "negative" | "neutral" | "mixed";
 export type UrgencyType = "critical" | "high" | "medium" | "low";

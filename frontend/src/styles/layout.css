@@ -19,9 +19,15 @@ body {
   min-height: 100vh;
 }
 
-#app {
+#root {
   display: flex;
   min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
 }
 
 /* Sidebar */
@@ -76,6 +82,7 @@ body {
   color: var(--color-gray-600);
   text-decoration: none;
   transition: all var(--transition-fast);
+  cursor: pointer;
 }
 
 .nav-item:hover {
@@ -107,16 +114,16 @@ body {
   margin-left: var(--sidebar-width);
   padding: var(--spacing-6);
   max-width: calc(100vw - var(--sidebar-width));
+  transition: margin-right 350ms ease-out;
+}
+
+.main-content.playground-open {
+  margin-right: 480px;
 }
 
 /* Page */
 .page {
-  display: none;
   animation: fadeIn var(--transition-normal);
-}
-
-.page.active {
-  display: block;
 }
 
 @keyframes fadeIn {
@@ -208,14 +215,10 @@ body {
   right: 0;
   bottom: 0;
   background: rgba(0, 0, 0, 0.5);
-  display: none;
+  display: flex;
   justify-content: center;
   align-items: center;
   z-index: var(--z-modal);
-}
-
-.modal-overlay.active {
-  display: flex;
 }
 
 .modal {
@@ -343,4 +346,5 @@ body {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-4);
+  padding: 0 var(--spacing-2);
 }

@@ -17,7 +17,8 @@
       "author_name": "research_guru",
       "author_id": "usr_discord_001",
       "created_at": "2026-01-19T14:30:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/general/123456"
+      "external_url": "https://discord.com/channels/notebooklm/general/123456",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_002",
@@ -26,7 +27,8 @@
       "author_name": "@academic_writer",
       "author_id": "usr_tw_002",
       "created_at": "2026-01-19T10:15:00Z",
-      "external_url": "https://twitter.com/academic_writer/status/123456789"
+      "external_url": "https://twitter.com/academic_writer/status/123456789",
+      "themes": ["export-features"]
     },
     {
       "id": "fb_003",
@@ -35,7 +37,8 @@
       "author_name": "techdev_sarah",
       "author_id": "usr_gh_003",
       "created_at": "2026-01-18T22:45:00Z",
-      "external_url": "https://github.com/google/notebooklm/issues/1234"
+      "external_url": "https://github.com/google/notebooklm/issues/1234",
+      "themes": ["audio-overview", "limits-quotas"]
     },
     {
       "id": "fb_004",
@@ -44,7 +47,8 @@
       "author_name": "StudentLife2026",
       "author_id": "usr_ios_004",
       "created_at": "2026-01-18T16:20:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["mobile-experience"]
     },
     {
       "id": "fb_005",
@@ -53,7 +57,8 @@
       "author_name": "PhD_candidate_mark",
       "author_id": "usr_discord_005",
       "created_at": "2026-01-19T09:00:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/help/789012"
+      "external_url": "https://discord.com/channels/notebooklm/help/789012",
+      "themes": ["accuracy-citations"]
     },
     {
       "id": "fb_006",
@@ -62,7 +67,8 @@
       "author_name": "Jennifer Walsh",
       "author_id": "usr_zd_006",
       "created_at": "2026-01-19T08:30:00Z",
-      "external_url": "https://support.notebooklm.com/tickets/98765"
+      "external_url": "https://support.notebooklm.com/tickets/98765",
+      "themes": ["enterprise-security"]
     },
     {
       "id": "fb_007",
@@ -71,7 +77,8 @@
       "author_name": "@ml_student",
       "author_id": "usr_tw_007",
       "created_at": "2026-01-17T20:00:00Z",
-      "external_url": "https://twitter.com/ml_student/status/234567890"
+      "external_url": "https://twitter.com/ml_student/status/234567890",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_008",
@@ -80,7 +87,8 @@
       "author_name": "u/productivity_hacker",
       "author_id": "usr_reddit_008",
       "created_at": "2026-01-18T14:30:00Z",
-      "external_url": "https://reddit.com/r/NotebookLM/comments/abc123"
+      "external_url": "https://reddit.com/r/NotebookLM/comments/abc123",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_009",
@@ -89,7 +97,8 @@
       "author_name": "FrustratedUser99",
       "author_id": "usr_android_009",
       "created_at": "2026-01-19T11:45:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["mobile-experience"]
     },
     {
       "id": "fb_010",
@@ -98,7 +107,8 @@
       "author_name": "lab_coordinator",
       "author_id": "usr_discord_010",
       "created_at": "2026-01-17T15:20:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/feature-requests/345678"
+      "external_url": "https://discord.com/channels/notebooklm/feature-requests/345678",
+      "themes": ["collaboration"]
     },
     {
       "id": "fb_011",
@@ -107,7 +117,8 @@
       "author_name": "Mrs. Patterson",
       "author_id": "usr_email_011",
       "created_at": "2026-01-16T10:00:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["organization"]
     },
     {
       "id": "fb_012",
@@ -116,7 +127,8 @@
       "author_name": "enterprise_dev",
       "author_id": "usr_gh_012",
       "created_at": "2026-01-18T09:15:00Z",
-      "external_url": "https://github.com/google/notebooklm/issues/1567"
+      "external_url": "https://github.com/google/notebooklm/issues/1567",
+      "themes": ["enterprise-security"]
     },
     {
       "id": "fb_013",
@@ -125,7 +137,8 @@
       "author_name": "@ESL_teacher_anna",
       "author_id": "usr_tw_013",
       "created_at": "2026-01-19T07:30:00Z",
-      "external_url": "https://twitter.com/ESL_teacher_anna/status/345678901"
+      "external_url": "https://twitter.com/ESL_teacher_anna/status/345678901",
+      "themes": ["internationalization", "audio-overview"]
     },
     {
       "id": "fb_014",
@@ -134,7 +147,8 @@
       "author_name": "David Chen",
       "author_id": "usr_zd_014",
       "created_at": "2026-01-19T16:00:00Z",
-      "external_url": "https://support.notebooklm.com/tickets/99001"
+      "external_url": "https://support.notebooklm.com/tickets/99001",
+      "themes": ["organization"]
     },
     {
       "id": "fb_015",
@@ -143,7 +157,8 @@
       "author_name": "BookwormJessica",
       "author_id": "usr_ios_015",
       "created_at": "2026-01-17T19:45:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_016",
@@ -152,7 +167,8 @@
       "author_name": "factchecker_101",
       "author_id": "usr_discord_016",
       "created_at": "2026-01-18T11:30:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/bugs/456789"
+      "external_url": "https://discord.com/channels/notebooklm/bugs/456789",
+      "themes": ["accuracy-citations"]
     },
     {
       "id": "fb_017",
@@ -161,7 +177,8 @@
       "author_name": "u/polyglot_reader",
       "author_id": "usr_reddit_017",
       "created_at": "2026-01-16T08:00:00Z",
-      "external_url": "https://reddit.com/r/NotebookLM/comments/def456"
+      "external_url": "https://reddit.com/r/NotebookLM/comments/def456",
+      "themes": ["internationalization"]
     },
     {
       "id": "fb_018",
@@ -170,7 +187,8 @@
       "author_name": "MobileFirstUser",
       "author_id": "usr_android_018",
       "created_at": "2026-01-17T12:15:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["mobile-experience", "ui-accessibility"]
     },
     {
       "id": "fb_019",
@@ -179,7 +197,8 @@
       "author_name": "speedreader_dev",
       "author_id": "usr_gh_019",
       "created_at": "2026-01-19T13:00:00Z",
-      "external_url": "https://github.com/google/notebooklm/issues/1789"
+      "external_url": "https://github.com/google/notebooklm/issues/1789",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_020",
@@ -188,7 +207,8 @@
       "author_name": "Dr. Michael Torres",
       "author_id": "usr_email_020",
       "created_at": "2026-01-15T14:30:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["enterprise-security"]
     },
     {
       "id": "fb_021",
@@ -197,7 +217,8 @@
       "author_name": "@podcast_producer",
       "author_id": "usr_tw_021",
       "created_at": "2026-01-18T18:00:00Z",
-      "external_url": "https://twitter.com/podcast_producer/status/456789012"
+      "external_url": "https://twitter.com/podcast_producer/status/456789012",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_022",
@@ -206,7 +227,8 @@
       "author_name": "visual_researcher",
       "author_id": "usr_discord_022",
       "created_at": "2026-01-19T15:45:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/feature-requests/567890"
+      "external_url": "https://discord.com/channels/notebooklm/feature-requests/567890",
+      "themes": ["limits-quotas"]
     },
     {
       "id": "fb_023",
@@ -215,7 +237,8 @@
       "author_name": "Alex Kim",
       "author_id": "usr_zd_023",
       "created_at": "2026-01-18T20:30:00Z",
-      "external_url": "https://support.notebooklm.com/tickets/99234"
+      "external_url": "https://support.notebooklm.com/tickets/99234",
+      "themes": ["limits-quotas"]
     },
     {
       "id": "fb_024",
@@ -224,7 +247,8 @@
       "author_name": "FutureDrMike",
       "author_id": "usr_ios_024",
       "created_at": "2026-01-16T21:00:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["accuracy-citations"]
     },
     {
       "id": "fb_025",
@@ -233,7 +257,8 @@
       "author_name": "u/dungeon_master_prime",
       "author_id": "usr_reddit_025",
       "created_at": "2026-01-17T23:30:00Z",
-      "external_url": "https://reddit.com/r/DnD/comments/ghi789"
+      "external_url": "https://reddit.com/r/DnD/comments/ghi789",
+      "themes": ["organization"]
     },
     {
       "id": "fb_026",
@@ -242,7 +267,8 @@
       "author_name": "security_researcher_j",
       "author_id": "usr_gh_026",
       "created_at": "2026-01-19T06:00:00Z",
-      "external_url": "https://github.com/google/notebooklm/issues/1890"
+      "external_url": "https://github.com/google/notebooklm/issues/1890",
+      "themes": ["enterprise-security"]
     },
     {
       "id": "fb_027",
@@ -251,7 +277,8 @@
       "author_name": "@gradschool_survivor",
       "author_id": "usr_tw_027",
       "created_at": "2026-01-18T04:30:00Z",
-      "external_url": "https://twitter.com/gradschool_survivor/status/567890123"
+      "external_url": "https://twitter.com/gradschool_survivor/status/567890123",
+      "themes": ["audio-overview"]
     },
     {
       "id": "fb_028",
@@ -260,7 +287,8 @@
       "author_name": "night_owl_student",
       "author_id": "usr_discord_028",
       "created_at": "2026-01-19T02:15:00Z",
-      "external_url": "https://discord.com/channels/notebooklm/feature-requests/678901"
+      "external_url": "https://discord.com/channels/notebooklm/feature-requests/678901",
+      "themes": ["ui-accessibility"]
     },
     {
       "id": "fb_029",
@@ -269,7 +297,8 @@
       "author_name": "PowerUser2024",
       "author_id": "usr_android_029",
       "created_at": "2026-01-19T10:00:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["mobile-experience", "audio-overview"]
     },
     {
       "id": "fb_030",
@@ -278,7 +307,108 @@
       "author_name": "Sarah Mitchell",
       "author_id": "usr_email_030",
       "created_at": "2026-01-17T16:00:00Z",
-      "external_url": null
+      "external_url": null,
+      "themes": ["accuracy-citations"]
+    },
+    {
+      "id": "fb_031",
+      "source_id": "twitter",
+      "content": "NotebookLM needs better integration with cloud storage! I want to directly import from my Google Drive/Dropbox folders instead of manually uploading each file. Would save so much time. #ProductivityTools",
+      "author_name": "@cloud_enthusiast",
+      "author_id": "usr_tw_031",
+      "created_at": "2026-01-20T09:30:00Z",
+      "external_url": "https://twitter.com/cloud_enthusiast/status/678901234",
+      "themes": ["export-features", "organization"]
+    },
+    {
+      "id": "fb_032",
+      "source_id": "discord",
+      "content": "Love the Audio Overview, but can we get video summaries too? Imagine an AI-generated video with visual diagrams explaining complex concepts from your research! Would be perfect for visual learners like me 📹✨",
+      "author_name": "visual_learner_sam",
+      "author_id": "usr_discord_032",
+      "created_at": "2026-01-20T11:15:00Z",
+      "external_url": "https://discord.com/channels/notebooklm/feature-requests/789012",
+      "themes": ["audio-overview"]
+    },
+    {
+      "id": "fb_033",
+      "source_id": "github",
+      "content": "## Feature: Real-time Collaboration with Cursor Support\n\nWould be amazing to see live cursors when multiple users are working in the same notebook. Just like Google Docs but for research collaboration. Current collaborative features feel too async.\n\n**Use case:** Remote research teams working on shared literature reviews",
+      "author_name": "collab_dev_maya",
+      "author_id": "usr_gh_033",
+      "created_at": "2026-01-20T14:00:00Z",
+      "external_url": "https://github.com/google/notebooklm/issues/2001",
+      "themes": ["collaboration"]
+    },
+    {
+      "id": "fb_034",
+      "source_id": "reddit",
+      "content": "The search function in NotebookLM is terrible. I have 50+ sources and can't find anything quickly. Need better filters, boolean operators, and maybe even semantic search across all my notebooks. Currently have to Ctrl+F manually.",
+      "author_name": "u/power_user_researcher",
+      "author_id": "usr_reddit_034",
+      "created_at": "2026-01-20T08:45:00Z",
+      "external_url": "https://reddit.com/r/NotebookLM/comments/jkl012",
+      "themes": ["organization", "ui-accessibility"]
+    },
+    {
+      "id": "fb_035",
+      "source_id": "app_store",
+      "content": "Please add Apple Watch support for Audio Overview! I go for runs and would love to listen to my research summaries without pulling out my phone. Just basic playback controls needed.",
+      "author_name": "ActiveRunner22",
+      "author_id": "usr_ios_035",
+      "created_at": "2026-01-20T06:30:00Z",
+      "external_url": null,
+      "themes": ["audio-overview", "mobile-experience"]
+    },
+    {
+      "id": "fb_036",
+      "source_id": "zendesk",
+      "content": "URGENT: We're experiencing issues with batch processing. Uploaded 100 documents for our legal department and the processing has been stuck at 47% for 6 hours. This is blocking our entire team. Case ID: #12345",
+      "author_name": "IT Admin - LegalCorp",
+      "author_id": "usr_zd_036",
+      "created_at": "2026-01-20T13:20:00Z",
+      "external_url": "https://support.notebooklm.com/tickets/99500",
+      "themes": ["enterprise-security", "limits-quotas"]
+    },
+    {
+      "id": "fb_037",
+      "source_id": "twitter",
+      "content": "The citation format in NotebookLM exports is inconsistent. Sometimes APA, sometimes MLA. For academic work, I need precise control over citation styles. @NotebookLM please add citation style options!",
+      "author_name": "@phd_in_progress",
+      "author_id": "usr_tw_037",
+      "created_at": "2026-01-20T15:45:00Z",
+      "external_url": "https://twitter.com/phd_in_progress/status/789012345",
+      "themes": ["export-features", "accuracy-citations"]
+    },
+    {
+      "id": "fb_038",
+      "source_id": "play_store",
+      "content": "Awesome app but desperately needs keyboard shortcuts! Power users like me want hotkeys for everything - create note, search, generate audio, etc. Would make the workflow 10x faster.",
+      "author_name": "KeyboardNinja",
+      "author_id": "usr_android_038",
+      "created_at": "2026-01-20T10:20:00Z",
+      "external_url": null,
+      "themes": ["ui-accessibility"]
+    },
+    {
+      "id": "fb_039",
+      "source_id": "discord",
+      "content": "Has anyone noticed the AI sometimes mixes up sources? I asked about Topic A (from Source 1) and it gave me info citing Source 2 which doesn't even mention Topic A. Cross-contamination issue?",
+      "author_name": "careful_researcher",
+      "author_id": "usr_discord_039",
+      "created_at": "2026-01-20T12:00:00Z",
+      "external_url": "https://discord.com/channels/notebooklm/help/890123",
+      "themes": ["accuracy-citations"]
+    },
+    {
+      "id": "fb_040",
+      "source_id": "email",
+      "content": "Hello,\n\nOur school district (serving 15,000 students) is interested in NotebookLM for classroom use. We need:\n- Bulk student account creation\n- Teacher dashboard to monitor usage\n- Content filtering for K-12 safety\n- Integration with Google Classroom\n\nCan you provide EDU pricing?\n\nSincerely,\nDr. Patricia Williams\nDirector of Technology",
+      "author_name": "Dr. Patricia Williams",
+      "author_id": "usr_email_040",
+      "created_at": "2026-01-20T07:00:00Z",
+      "external_url": null,
+      "themes": ["enterprise-security", "collaboration"]
     }
   ],
   "themes": [

@@ -1,0 +1,27 @@
+{
+  "requirements": "We will build an advanced search feature that allows users to filter feedback by sentiment, urgency, date range, and keywords. Users can save their search filters as presets for quick access. The search will support boolean operators (AND, OR, NOT) and fuzzy matching for typos.",
+  "feedback_items": [
+    {
+      "id": "fb-1",
+      "content": "I wish I could search for feedback by date and sentiment at the same time",
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "summary": "Need to search by date and sentiment together"
+    },
+    {
+      "id": "fb-2",
+      "content": "The current search is too basic, I need advanced filtering options",
+      "sentiment": "negative",
+      "urgency": "high",
+      "summary": "Need advanced filtering capabilities"
+    },
+    {
+      "id": "fb-3",
+      "content": "Can we have a way to export search results to CSV?",
+      "sentiment": "neutral",
+      "urgency": "low",
+      "summary": "Need CSV export functionality"
+    }
+  ],
+  "mode": "validator"
+}

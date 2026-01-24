@@ -72,6 +72,20 @@ CREATE TABLE feature_requests (
   updated_at TEXT DEFAULT (datetime('now'))
 );
 
+-- Feature specifications created by PMs
+CREATE TABLE feature_specs (
+  id TEXT PRIMARY KEY,
+  title TEXT NOT NULL,
+  requirements TEXT NOT NULL,
+  context_feedback_ids TEXT NOT NULL,  -- JSON array of feedback IDs
+  theme_ids TEXT NOT NULL,             -- JSON array of theme IDs
+  ai_mode TEXT CHECK(ai_mode IN ('validator', 'sounding_board')) DEFAULT 'validator',
+  is_note INTEGER DEFAULT 0,           -- 1 if this is a simple note without feedback context
+  conversation TEXT,                   -- JSON array of conversation messages
+  created_at TEXT DEFAULT (datetime('now')),
+  updated_at TEXT DEFAULT (datetime('now'))
+);
+
 -- Indexes for common queries
 CREATE INDEX idx_feedback_source ON feedback(source_id);
 CREATE INDEX idx_feedback_created ON feedback(created_at);
@@ -82,3 +96,5 @@ CREATE INDEX idx_feedback_themes_feedback ON feedback_themes(feedback_id);
 CREATE INDEX idx_feedback_themes_theme ON feedback_themes(theme_id);
 CREATE INDEX idx_feature_requests_status ON feature_requests(status);
 CREATE INDEX idx_feature_requests_priority ON feature_requests(priority_score DESC);
+CREATE INDEX idx_feature_specs_created ON feature_specs(created_at DESC);
+CREATE INDEX idx_feature_specs_updated ON feature_specs(updated_at DESC);

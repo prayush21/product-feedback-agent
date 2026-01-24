@@ -1,4 +1,4 @@
-/* CSS Custom Properties - Easy to migrate to theme.ts for React */
+/* CSS Custom Properties */
 :root {
   /* Colors - Primary */
   --color-primary: #3b82f6;
@@ -108,11 +108,4 @@
   --z-dropdown: 100;
   --z-modal: 200;
   --z-toast: 300;
-}
-
-/* Dark mode support (future) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* Override with dark colors when needed */
-  }
 }
